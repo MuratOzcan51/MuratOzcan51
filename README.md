@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Murat</h1>
-<h3 align="center">A passionate Data Engineer from Turkey</h3>
+<h3 align="center">A passionate Devops Engineer from Turkey</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=muratozcan51&label=Profile%20views&color=0e75b6&style=flat" alt="muratozcan51" /> </p>
 
-- 🔭 I’m currently working on Data Engineering
+- 🔭 I’m currently working on Data 
 
 - 📝 I regularly write articles on [https://medium.com/@muratozcann](https://medium.com/@muratozcann)
 
